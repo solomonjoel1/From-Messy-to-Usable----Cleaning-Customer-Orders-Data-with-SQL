@@ -12,7 +12,7 @@ Cleaned a messy Nigerian e-commerce dataset with 200 customers, 1,020 orders, an
 - Delivery date before order date
 
 ## What I Did
-1. Created `customers_cleaned`, `orders_cleaned`, `products_cleaned` - never touched raw tables
+1. Created `customers_cleaned`, `orders_cleaned`, `products_cleaned` 
 2. Deduplicated by full name - 200 unique customers
 3. Fixed City -> State mapping: `Lekki/Ikeja -> Lagos`, `Abuja -> FCT`, `Ibadan -> Oyo`, etc.
 4. Removed invalid quantities and fixed `total_amount = quantity * unit_price`
