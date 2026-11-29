@@ -1,0 +1,41 @@
+"product_id","product_name","product_category","unit_price","stock_quantity","supplier"
+1,Dangote Cement 50kg,Cement,9500.00,500,Dangote
+2,BUA Cement 50kg,Cement,9200.00,420,BUA
+3,Lafarge Elephant Cement 50kg,Cement,9400.00,300,Lafarge
+4,"16mm Iron Rod - 12m",Steel & Iron,14500.00,200,African Steel
+5,"12mm Iron Rod - 12m",Steel & Iron,9800.00,250,African Steel
+6,"10mm Iron Rod - 12m",Steel & Iron,7200.00,180,African Steel
+7,"8mm Iron Rod - 12m",Steel & Iron,4800.00,300,African Steel
+8,"6 Inch Block",Blocks & Bricks,850.00,2000,Ikorodu Blocks
+9,"9 Inch Block",Blocks & Bricks,1100.00,1500,Ikorodu Blocks
+10,Red Brick,Blocks & Bricks,350.00,5000,Ogun Bricks
+11,Long Span Roofing Sheet - 0.45mm,Roofing,12500.00,120,Aluminium Co
+12,Step Tiles Roofing Sheet,Roofing,15800.00,90,Aluminium Co
+13,Corrugated Roofing Sheet,Roofing,7800.00,200,Aluminium Co
+14,Roofing Nails 1kg,Roofing,4500.00,400,Aluminium Co
+15,Berger Emulsion Paint 20L - White,Paint,42000.00,80,Berger
+16,Berger Gloss Paint 4L - White,Paint,18500.00,100,Berger
+17,Dulux Weathershield 15L,Paint,55000.00,60,Dulux
+18,Fine Coat Emulsion 20L,Paint,28500.00,90,Fine Coat
+19,"60x60 Floor Tile - White",Tiles,8500.00,150,Royal Ceramics
+20,"60x60 Floor Tile - Marble",Tiles,9800.00,120,Royal Ceramics
+21,Wall Tile 25x40 - Blue,Tiles,6200.00,200,Royal Ceramics
+22,Interlocking Tile - Red,Tiles,4500.00,300,Royal Ceramics
+23,PVC Pipe 4 Inch - 4m,Plumbing,8500.00,180,Chinmark Plastics
+24,PVC Pipe 3 Inch - 4m,Plumbing,6500.00,200,Chinmark Plastics
+25,Water Tank 1000L - GP,Plumbing,95000.00,25,Geepee
+26,Water Tank 2000L - GP,Plumbing,165000.00,15,Geepee
+27,Tap / Faucet - Chrome,Plumbing,12000.00,100,Geepee
+28,WC Toilet Set - White,Plumbing,78000.00,30,Twiford
+29,Electrical Cable 2.5mm - 100m,Electrical,45000.00,70,Coleman Cables
+30,Electrical Cable 1.5mm - 100m,Electrical,32000.00,80,Coleman Cables
+31,Socket Outlet - Double,Electrical,3500.00,250,Chint
+32,Switch - 1 Gang,Electrical,2200.00,300,Chint
+33,Distribution Board - 8 Way,Electrical,28000.00,40,Chint
+34,"2x2 Wood Plank - 12ft",Wood & Timber,6500.00,150,Lekki Timber
+35,"2x3 Wood Plank - 12ft",Wood & Timber,7800.00,120,Lekki Timber
+36,Plywood 18mm - 4x8,Wood & Timber,22500.00,60,Lekki Timber
+37,Sharp Sand - 1 Trip (30 Tons),Sand & Aggregates,185000.00,10,Ogun Quarry
+38,Granite - 1 Trip (30 Tons),Sand & Aggregates,250000.00,10,Ogun Quarry
+39,Plaster Sand - 1 Trip,Sand & Aggregates,120000.00,10,Ogun Quarry
+40,Gravel - 3/4 Inch - 1 Trip,Sand & Aggregates,220000.00,8,Ogun Quarry
