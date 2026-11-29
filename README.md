@@ -1,6 +1,6 @@
 # Messy Data Cleaning with PostgreSQL
 
-Cleaned a messy Nigerian e-commerce dataset with 200 customers, 1,020 orders, and 50 products.
+Cleaned a raw Nigerian building and construction dataset in Postgre
 
 ## The Mess I Found
 - Duplicate customers with same full name
